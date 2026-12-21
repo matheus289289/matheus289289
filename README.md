@@ -19,10 +19,11 @@
 
 ## 🚀 Projetos em destaque
 
-**[samba-rsync-backup](https://github.com/matheus289289/samba-rsync-backup):** backup incremental de compartilhamentos Samba com rsync e hardlinks, limpeza automática quando o disco enche e notificações no Discord. Feito em Bash.
+**[samba-rsync-backup](https://github.com/matheus289289/samba-rsync-backup):** Backup incremental de compartilhamentos Samba com rsync e hardlinks, limpeza automática quando o disco enche e notificações no Discord. Feito em Bash.
 
-**SISCAUT:** sistema web para controle de cautelas de equipamentos, com login, geração de termo em PDF, registro de devoluções e painel de pendências. Feito com Flask, PostgreSQL e JavaScript. *(repositório privado)*
+**[SISCAUT](https://github.com/matheus289289/Siscaut):** Sistema web para controle de cautelas de equipamentos, com login, geração de termo em PDF, registro de devoluções e painel de pendências. Feito com Flask, PostgreSQL e JavaScript. *(repositório privado)*
 
+**[Ferramentas - STI](https://github.com/matheus289289/Ferramentas---STI):** Portal web de utilitários da STI: PDF (unir, dividir, comprimir, PDF ↔ imagens), imagens, remover fundo, vídeo e áudio, download de vídeos, QR Code (texto, link, PIX e Wi-Fi), etiquetas de identificação em lote e gerador de senhas. É uma página só: o menu lateral e os cartões da tela inicial abrem cada ferramenta sem recarregar. Chat integrado ao portal para suporte imediato aos usuários durante a navegação.
 ---
 
 ## 🎓 Formação e cursos
