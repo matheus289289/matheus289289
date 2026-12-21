@@ -1,82 +1,54 @@
 # Olá, eu sou o Matheus Tavares Gomes! 👋
 
-**Profissional focado em Infraestrutura de TI, Administração de Sistemas e Cibersegurança (Blue Team).
-Experiência com ambientes Linux/Windows, monitoramento de infraestrutura com Zabbix,
-automação de tarefas com Python, suporte técnico N2 e diagnóstico de hardware.**
-
----
-
-## 👨‍💻 Sobre mim
-
-- **🌐 Redes: TCP/IP, Roteamento, Switching, CCNA2**
-
-- **🖥 Sistemas: Linux (Ubuntu/Debian), Windows Server, Active Directory**
-- **📊 Monitoramento: Zabbix**
-- **🔥 Segurança: pfSense, Cibersegurança (Blue Team)**
-- **🤖 Automação: Python para automação de tarefas**
-- **🔧 Hardware: Manutenção e diagnóstico de computadores**
-- **🛠 Suporte: Troubleshooting e suporte técnico N2**
+**Desenvolvedor Python e profissional de Infraestrutura de TI**, formado em Análise e Desenvolvimento de Sistemas e cursando o 5º período de Engenharia de Software. Atuo com redes, servidores Linux e suporte técnico, da orientação ao usuário à montagem e manutenção de notebooks e desktops.
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40"/>
-</p>
-
-Tecnologias com as quais trabalho ou estudo:
-
-- **Linux (Ubuntu / Debian)**
-- **Windows Server**
-- **Zabbix**
-- **GLPI**
-- **pfSense**
-- **TCP/IP e Redes**
-- **Python para automação**
-- **Manutenção de Hardware**
+- 🌐 **Redes:** TCP/IP, roteamento, switching e configuração de switches gerenciáveis Cisco
+- 🏗️ **Infraestrutura física:** cabeamento estruturado, projetos de pontos de rede (tomadas RJ45) e organização de racks e switches
+- 🖥️ **Sistemas:** Linux (Ubuntu/Debian/Oracle Linux), Windows Server, Active Directory
+- 🗄️ **Servidores e serviços:** administração de servidores Samba, Zabbix (monitoramento) e GLPI (gestão de TI)
+- 🧱 **Virtualização:** hypervisors XenServer e Proxmox VE
+- 🔥 **Segurança:** firewall pfSense
+- 🤖 **Desenvolvimento e automação:** Python, Bash, Git
+- 🔧 **Suporte e hardware:** orientação a usuários, suporte N2, montagem e manutenção de notebooks e desktops
 
 ---
 
-## 🎓 Certificações
+## 🚀 Projetos em destaque
 
-- **CCNA2**
-- **Análise e Desenvolvimento de Sistemas**
-- **Python**
+**[samba-rsync-backup](https://github.com/matheus289289/samba-rsync-backup):** backup incremental de compartilhamentos Samba com rsync e hardlinks, limpeza automática quando o disco enche e notificações no Discord. Feito em Bash.
 
----
-
-## 📚 Atualmente estudando
-
-- Automação de redes com **Python**
-- Administração avançada de **Linux**
-- Configuração de **Firewalls e Servidores**
+**SISCAUT:** sistema web para controle de cautelas de equipamentos, com login, geração de termo em PDF, registro de devoluções e painel de pendências. Feito com Flask, PostgreSQL e JavaScript. *(repositório privado)*
 
 ---
 
-## 🎯 Objetivo Profissional
+## 🎓 Formação e cursos
 
-Atuar na área de **Infraestrutura de Redes, Administração de Sistemas Linux e Segurança da Informação**, aplicando automação para melhorar a eficiência operacional dos ambientes de TI.
+- Análise e Desenvolvimento de Sistemas (concluído)
+- Engenharia de Software (5º período, em andamento)
+- CCNA2
+- Introdução à Cibersegurança (Cisco)
+- Python
+
+## 📚 Estudando agora
+
+- Desenvolvimento com Python
+- Administração avançada de Linux
+- Configuração de firewalls e servidores
 
 ---
 
 ## 📫 Vamos nos conectar?
 
 <a href="https://www.linkedin.com/in/matheus-tavares-gomes-ba43b4136/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35" alt="LinkedIn"/>
 </a>
 &nbsp;&nbsp;
 <a href="mailto:matheustavaresgomes1@gmail.com">
-<img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="35"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/matheus289289">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35"/>
+<img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="35" alt="E-mail"/>
 </a>
 
-📍 Localização: Rio de Janeiro, Brasil
+📍 Rio de Janeiro, Brasil
