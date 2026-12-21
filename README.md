@@ -31,7 +31,7 @@
 - Engenharia de Software (5º período, em andamento)
 - CCNA2
 - Introdução à Cibersegurança (Cisco)
-- Python
+- Curso Expedito de Supervisor de Redes LINUX (**C-Exp-Sup-LINUX**)
 
 ## 📚 Estudando agora
 
